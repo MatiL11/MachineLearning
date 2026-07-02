@@ -1,0 +1,83 @@
+ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=ÁRBOL DE DECISIÓN (CLASIFICACIÓN) – Dataset: Iris
+=
+Muestras: 150 | Variables: 4
+Clases: [np.str_('setosa'), np.str_('versicolor'), np.str_('virginica')]
+Mejor profundidad: 4
+
+Importancia de variables:
+  petal length (cm): 0.5656
+  petal width (cm): 0.4112
+  sepal width (cm): 0.0169
+  sepal length (cm): 0.0063
+
+
+=============================================
+  Métricas de clasificación  Árbol Decisión depth=4 – Iris
+=============================================
+  Accuracy : 0.9333 (93.33%)
+
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        10
+  versicolor       0.90      0.90      0.90        10
+   virginica       0.90      0.90      0.90        10
+
+    accuracy                           0.93        30
+   macro avg       0.93      0.93      0.93        30
+weighted avg       0.93      0.93      0.93        30
+
+=============================================
+
+Interpretación:
+  Los árboles de decisión son completamente interpretables. En Iris,
+  el largo y ancho del pétalo son las variables más discriminantes.
+  Con solo 2-3 niveles se logra separar perfectamente las especies.

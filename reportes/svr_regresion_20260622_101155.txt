@@ -1,0 +1,73 @@
+SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=SVR (REGRESIÓN) – Dataset: Energy Efficiency
+=
+Target: usr | Muestras: 8192 | Variables: 21
+
+Comparación de kernels (C=10, epsilon=0.1):
+  Kernel linear: R²=0.5406  RMSE=11.7335
+  Kernel rbf: R²=0.9539  RMSE=3.7179
+  Kernel poly: R²=-1.3658  RMSE=26.6256
+
+Mejor kernel: rbf
+
+=============================================
+  Métricas de regresión  SVR kernel=rbf – Energy Efficiency
+=============================================
+  MSE  : 13.8225
+  RMSE : 3.7179
+  MAE  : 2.1116
+  R²   : 0.9539
+=============================================
+
+Interpretación:
+  El SVR con kernel RBF suele superar al lineal cuando la relación
+  entre variables no es lineal, como ocurre en datos de eficiencia
+  energética donde el diseño del edificio tiene efectos complejos.

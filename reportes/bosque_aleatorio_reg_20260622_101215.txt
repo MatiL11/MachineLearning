@@ -1,0 +1,80 @@
+BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=BOSQUE ALEATORIO (REGRESIÓN) – Dataset: Air Quality
+=
+Muestras: 9005 | Variables: 64
+Hiperparámetros: n_estimators=100, max_depth=10
+
+Top 10 variables por importancia:
+EADM7__0      0.771664
+CHSI2__0      0.125033
+NASI2__0      0.018438
+CHSI2__n60    0.008112
+VALI2__0      0.007448
+NASI2__n6     0.005617
+NAPM7__n60    0.004622
+CHSI2__n48    0.004340
+NAPM7__n36    0.003001
+VALI2__n24    0.002820
+
+
+=============================================
+  Métricas de regresión  Bosque Aleatorio – Air Quality
+=============================================
+  MSE  : 3.9502
+  RMSE : 1.9875
+  MAE  : 1.2601
+  R²   : 0.9990
+=============================================
+
+Interpretación:
+  El bosque aleatorio promedia múltiples árboles reduciendo la varianza.
+  Las lecturas de sensores de otros gases (NOx, NO2) suelen correlacionar
+  fuertemente con la concentración de CO.

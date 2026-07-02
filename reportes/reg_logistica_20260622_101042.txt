@@ -1,0 +1,77 @@
+REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=REGRESIÓN LOGÍSTICA – Dataset: Breast Cancer
+=
+Muestras: 569 | Variables: 30
+Clases: [np.str_('malignant'), np.str_('benign')]
+AUC-ROC: 0.9954
+
+
+=============================================
+  Métricas de clasificación  Reg. Logística – Breast Cancer
+=============================================
+  Accuracy : 0.9825 (98.25%)
+
+              precision    recall  f1-score   support
+
+   malignant       0.98      0.98      0.98        42
+      benign       0.99      0.99      0.99        72
+
+    accuracy                           0.98       114
+   macro avg       0.98      0.98      0.98       114
+weighted avg       0.98      0.98      0.98       114
+
+=============================================
+
+Interpretación:
+  La regresión logística produce probabilidades directas de malignidad.
+  Un AUC cercano a 1 indica excelente discriminación entre clases.
+  Variables como 'worst radius' y 'worst perimeter' suelen ser las
+  más predictivas de malignidad.

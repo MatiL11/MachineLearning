@@ -1,0 +1,81 @@
+REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=REGRESIÓN LINEAL MÚLTIPLE – Dataset: Wine Quality
+=
+Muestras: 1599 | Variables: 11
+Variables: ['fixed_acidity', 'volatile_acidity', 'citric_acid', 'residual_sugar', 'chlorides', 'free_sulfur_dioxide', 'total_sulfur_dioxide', 'density', 'pH', 'sulphates', 'alcohol']
+
+Coeficientes (estandarizados):
+alcohol                 0.296628
+volatile_acidity       -0.179439
+sulphates               0.146815
+total_sulfur_dioxide   -0.120008
+chlorides              -0.089084
+pH                     -0.060610
+free_sulfur_dioxide     0.058015
+fixed_acidity           0.039789
+citric_acid            -0.027512
+density                -0.019204
+residual_sugar          0.009421
+
+
+=============================================
+  Métricas de regresión  Reg. Lineal Múltiple – Wine Quality
+=============================================
+  MSE  : 0.3900
+  RMSE : 0.6245
+  MAE  : 0.5035
+  R²   : 0.4032
+=============================================
+
+Interpretación:
+  La regresión múltiple captura la contribución de cada variable química
+  en la puntuación de calidad. El alcohol y la acidez volátil suelen
+  ser los predictores más influyentes.

@@ -1,0 +1,83 @@
+SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=SVM CLASIFICACIÓN – Dataset: Digits
+=
+Muestras: 1797 | Píxeles: 64
+Kernel: RBF | C=10 | gamma=scale
+
+
+=============================================
+  Métricas de clasificación  SVM – Digits
+=============================================
+  Accuracy : 0.9806 (98.06%)
+
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        36
+           1       0.97      0.97      0.97        36
+           2       1.00      1.00      1.00        35
+           3       1.00      1.00      1.00        37
+           4       0.95      0.97      0.96        36
+           5       0.97      1.00      0.99        37
+           6       0.97      1.00      0.99        36
+           7       0.95      0.97      0.96        36
+           8       1.00      0.94      0.97        35
+           9       1.00      0.94      0.97        36
+
+    accuracy                           0.98       360
+   macro avg       0.98      0.98      0.98       360
+weighted avg       0.98      0.98      0.98       360
+
+=============================================
+
+Interpretación:
+  El SVM con kernel RBF proyecta los datos a un espacio de alta dimensión
+  donde los dígitos son linealmente separables. Sobre Digits alcanza
+  accuracy > 98%, siendo uno de los mejores clasificadores clásicos.

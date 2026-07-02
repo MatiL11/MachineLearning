@@ -1,0 +1,75 @@
+REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=REGRESIÓN POLINOMIAL – Dataset: California Housing
+=
+Variable X: MedInc | Variable y: Precio de vivienda
+Muestras (submuestreo): 3000
+
+Comparación de grados:
+  Grado 1: R²=0.4750  RMSE=0.8295
+  Grado 2: R²=0.4761  RMSE=0.8286
+  Grado 3: R²=0.4885  RMSE=0.8187
+  Grado 4: R²=0.4888  RMSE=0.8185
+
+Mejor grado: 4
+
+=============================================
+  Métricas de regresión  Regresión Polinomial Grado 4 – California Housing
+=============================================
+  MSE  : 0.6699
+  RMSE : 0.8185
+  MAE  : 0.6251
+  R²   : 0.4888
+=============================================
+
+Interpretación:
+  El ajuste polinomial captura la relación no lineal entre ingreso
+  y precio. A mayor grado mayor ajuste al train, pero riesgo de
+  sobreajuste. El grado 2-3 suele ser el mejor trade-off.

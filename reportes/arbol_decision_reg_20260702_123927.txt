@@ -1,0 +1,85 @@
+ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=ÁRBOL DE DECISIÓN (REGRESIÓN) – Dataset: Bike Sharing
+=
+Muestras: 17379 | Variables: 8
+
+Comparación de profundidades:
+  max_depth=3: R²=0.4848  RMSE=127.7294
+  max_depth=5: R²=0.6417  RMSE=106.5184
+  max_depth=8: R²=0.8119  RMSE=77.1700
+  max_depth=None: R²=0.8451  RMSE=70.0448
+
+Mejor profundidad: None
+
+Top variables por importancia:
+hour         0.560115
+weekday      0.123404
+temp         0.116333
+year         0.080733
+humidity     0.037951
+feel_temp    0.032935
+month        0.032562
+windspeed    0.015967
+
+
+=============================================
+  Métricas de regresión  Árbol Decisión depth=None – Bike Sharing
+=============================================
+  MSE  : 4906.2780
+  RMSE : 70.0448
+  MAE  : 40.0624
+  R²   : 0.8451
+=============================================
+
+Interpretación:
+  Los árboles de decisión son interpretables y muestran qué variables
+  son más determinantes. La hora del día y la temperatura suelen ser
+  los factores principales en demanda de bicicletas.

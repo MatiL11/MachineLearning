@@ -1,0 +1,94 @@
+BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=BOSQUE ALEATORIO (CLASIFICACIÓN) – Dataset: Breast Cancer
+=
+Muestras: 569 | Variables: 30
+Clases: [np.str_('malignant'), np.str_('benign')]
+Hiperparámetros: n_estimators=200, max_depth=None
+AUC-ROC: 0.9931
+
+Top variables por importancia:
+worst perimeter         0.133100
+worst area              0.128052
+worst concave points    0.108107
+mean concave points     0.094414
+worst radius            0.090639
+mean radius             0.058662
+mean perimeter          0.055242
+mean area               0.049938
+mean concavity          0.046207
+worst concavity         0.035357
+area error              0.034368
+mean compactness        0.018094
+worst texture           0.017869
+worst compactness       0.014481
+mean texture            0.014317
+
+
+=============================================
+  Métricas de clasificación  Bosque Aleatorio – Breast Cancer
+=============================================
+  Accuracy : 0.9561 (95.61%)
+
+              precision    recall  f1-score   support
+
+   malignant       0.95      0.93      0.94        42
+      benign       0.96      0.97      0.97        72
+
+    accuracy                           0.96       114
+   macro avg       0.96      0.95      0.95       114
+weighted avg       0.96      0.96      0.96       114
+
+=============================================
+
+Interpretación:
+  El bosque aleatorio es robusto al sobreajuste y provee importancias
+  de variables confiables. Sobre Breast Cancer supera al árbol simple
+  gracias al promedio de 200 árboles con subconjuntos de variables.

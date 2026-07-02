@@ -1,0 +1,71 @@
+REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=REGRESIÓN LINEAL SIMPLE – Dataset: Diabetes
+=
+Descripción: Predice la progresión de diabetes usando solo la variable BMI.
+Tamaño del dataset: 442 muestras
+Train/Test split: 80% / 20%
+
+Coeficiente (pendiente): 998.5777
+Intercepto: 152.0034
+
+=============================================
+  Métricas de regresión  Regresión Lineal Simple – Diabetes
+=============================================
+  MSE  : 4061.8259
+  RMSE : 63.7325
+  MAE  : 52.2600
+  R²   : 0.2334
+=============================================
+
+Interpretación:
+  Un R² > 0.3 indica correlación moderada; la regresión lineal simple
+  con una sola variable es una primera aproximación. Se esperan residuos
+  dispersos ya que la diabetes depende de múltiples factores.
